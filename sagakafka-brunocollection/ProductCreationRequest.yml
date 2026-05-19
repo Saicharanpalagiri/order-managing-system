@@ -1,0 +1,23 @@
+info:
+  name: ProductCreationRequest
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8081/products
+  body:
+    type: json
+    data: |-
+      {
+        "name":"Iphone 1",
+        "price":10.01,
+        "quantity":10
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

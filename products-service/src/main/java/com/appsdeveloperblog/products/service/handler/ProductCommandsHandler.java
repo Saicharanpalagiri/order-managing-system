@@ -63,4 +63,6 @@ public class ProductCommandsHandler {
                 new ProductReservationCancelledEvent(command.getProductId(), command.getOrderId());
         kafkaTemplate.send(productEventsTopicName, productReservationCancelledEvent);
     }
+
+
 }
